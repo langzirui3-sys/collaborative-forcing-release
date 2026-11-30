@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://langzirui3-sys.github.io/collaborative-forcing-project/"><strong>Project page</strong></a> ·
-  <a href="https://langzirui3-sys.github.io/collaborative-forcing-project/paper.pdf"><strong>Paper</strong></a> ·
+  <a href="https://arxiv.org/pdf/2611.37541"><strong>Paper</strong></a> ·
   <a href="#teaser"><strong>Teaser</strong></a> ·
   <a href="#quick-start"><strong>Quick start</strong></a>
 </p>
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://langzirui3-sys.github.io/collaborative-forcing-project/paper.pdf">
+  <a href="https://arxiv.org/pdf/2611.37541#page=1">
     <img src="docs/paper-cover.webp" width="860"
       alt="Preprint Figure 1 with four generated video examples and the matched 30-second Rolling Forcing comparison">
   </a>
@@ -52,7 +52,7 @@ state, and FuseStep combines the missing-history prefill with the first
 resumed Draft denoising step.
 
 The paper compares three Draft backends at 15 and 30 seconds. Video-ready
-time includes generation, decoding, and encoding. [Paper, Table 1](https://langzirui3-sys.github.io/collaborative-forcing-project/paper.pdf)
+time includes generation, decoding, and encoding. [Paper, Table 1](https://arxiv.org/pdf/2611.37541)
 
 ## Teaser
 
@@ -128,15 +128,20 @@ end-to-end GPU generation remains unverified.
 
 ## Citation
 
+[arXiv:2611.37541](https://arxiv.org/abs/2611.37541)
+
 <details>
 <summary>BibTeX</summary>
 
 ```bibtex
 @misc{lang2026collaborativeforcing,
-  title  = {Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation},
-  author = {Lang, Zirui and Wang, Xijun and Zhao, Wenbiao and Qiao, Runzhong and Zhang, Saining},
-  year   = {2026},
-  url    = {https://langzirui3-sys.github.io/collaborative-forcing-project/}
+  title         = {Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation},
+  author        = {Lang, Zirui and Wang, Xijun and Zhao, Wenbiao and Qiao, Runzhong and Zhang, Saining},
+  year          = {2026},
+  eprint        = {2611.37541},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.37541}
 }
 ```
 
